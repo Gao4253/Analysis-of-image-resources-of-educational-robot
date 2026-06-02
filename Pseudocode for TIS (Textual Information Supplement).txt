@@ -1,0 +1,15 @@
+Algorithm: Compute TIS
+
+Input: Text T (string)
+Output: TIS value
+
+1. Tokenize T into words: tokens = tokenize(T)
+2. Remove punctuation and stopwords (e.g., "the", "and", "of")
+3. Initialize: N_env = 0, N_causal = 0, N_logical = 0
+4. For each word w in tokens:
+      if w in environment_words (e.g., "classroom", "outside", "morning") then N_env += 1
+      if w in causal_words (e.g., "because", "therefore", "lead to") then N_causal += 1
+      if w in logical_words (e.g., "first", "then", "on the other hand") then N_logical += 1
+5. N_total = len(tokens)
+6. TIS = (N_env + N_causal + N_logical) / N_total
+7. Return TIS

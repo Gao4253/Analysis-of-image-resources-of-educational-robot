@@ -1,0 +1,14 @@
+Algorithm: Compute CLI
+
+Input: Image I, set of visual features F = {f1, f2, ..., fn}
+Output: CLI value
+
+1. Initialize counters: N1 = 0, N2 = 0, N3 = 0, N4 = 0, N5 = 0, N6 = 0
+2. For each feature fi in F:
+      Assign Bloom level L(fi) in {1,2,3,4,5,6}  
+      // 1=Remember, 2=Understand, 3=Apply, 4=Analyze, 5=Evaluate, 6=Create
+      Increment N_L(fi) by 1
+3. Define weights: w1=1, w2=2, w3=4, w4=8, w5=16, w6=32
+4. N_total = N1 + N2 + N3 + N4 + N5 + N6
+5. CLI = (w1*N1 + w2*N2 + w3*N3 + w4*N4 + w5*N5 + w6*N6) / N_total
+6. Return CLI

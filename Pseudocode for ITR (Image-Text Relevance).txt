@@ -1,0 +1,12 @@
+Algorithm: Compute ITR
+
+Input: Image I, Text T
+Output: ITR value
+
+1. Extract core entities from image: Set_img = {e1, e2, ..., em}
+   (e.g., objects, characters, actions)
+2. Extract core entities from text: Set_txt = {f1, f2, ..., fk}
+   (e.g., nouns, verb phrases)
+3. Compute common entities: N_common = |Set_img กษ Set_txt|
+4. Compute ITR = N_common / (|Set_img| + |Set_txt| - N_common)
+5. Return ITR
